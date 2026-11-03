@@ -7,7 +7,7 @@ Estoy actualmente metido en pentesting web, red teaming, aprendiendo sobre solid
 
 ### 🚀 Sobre mí y en qué estoy enfocado
 - 🛡️ Aprendiendo pentesting y más en **Hack The Box**. Ademas, ultimamente estoy haciendo writeups para compartirlos aquí en github
-- ⛓️ Aprendiendo **Solidity** y metiendo cada vez más en Smart Contracts.
+- ⛓️ Aprendiendo **Rust** :D
 - 🌐 Tengo un sitio web donde puse minitutoriales sobre finanzas y criptomonedas.
 - 🐍 Aprendiendo más sobre **Python** y **Bash** (linux) para crear herramientas que puedan automatizar cosas.
 
@@ -29,8 +29,8 @@ Estoy actualmente metido en pentesting web, red teaming, aprendiendo sobre solid
 ![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=portswigger&logoColor=white)
 
-**Desarrollo & Blockchain**  
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+**Desarrollo**  
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
