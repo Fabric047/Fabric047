@@ -10,15 +10,17 @@ Estoy actualmente metido en pentesting web, red teaming, aprendiendo Rust y más
 - ⛓️ Aprendiendo **Rust** :D
 - 🌐 Tengo un sitio web donde puse minitutoriales sobre finanzas y criptomonedas.
 - 🐍 Aprendiendo más sobre **Python** y **Bash** (linux) para crear herramientas que puedan automatizar cosas.
+- 👥 Red social llamada **HumorGeek** como proyecto personal
 
 ---
 
 ### Mis páginas
 🌐 **[Mi página web](https://krypto-byte.com/)**
 
-🎯 [Mi Perfil HackTheBox](https://profile.hackthebox.com/profile/019e526c-dfe5-722d-a67f-ff2225ff5ace?utm_medium=copy_url)
+👥 [Red social: HumorGeek](https://www.humorgeek.app/)
 
 📊 [Mi Linkedin](https://www.linkedin.com/in/fabricioparedescaballero/)
+
 ---
 
 ### 🛠️ Tecnologías y Herramientas
