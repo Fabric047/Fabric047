@@ -17,7 +17,7 @@ Estoy actualmente metido en pentesting web, red teaming, aprendiendo Rust y más
 ### Mis páginas
 🌐 **[Mi página web](https://krypto-byte.com/)**
 
-👥 [Red social: HumorGeek](https://www.humorgeek.app/)
+👥 [Red social creada: HumorGeek](https://www.humorgeek.app/)
 
 📊 [Mi Linkedin](https://www.linkedin.com/in/fabricioparedescaballero/)
 
